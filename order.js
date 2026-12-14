@@ -80,6 +80,7 @@ orderForm.addEventListener("submit", function (event) {
 
     let hasil = "Nama: " + document.querySelector("#nama").value;
     hasil += "\nWhatsApp: " + document.querySelector("#hp").value;
+    hasil += "\nEmail: " + document.querySelector("#email").value;
     hasil += "\n\nDaftar Pesanan:\n" + daftarPesanan;
     hasil += "\nTotal Pembayaran: Rp" + total.toLocaleString("id-ID");
     hasil += "\nJenis Pesanan: " + jenis;
